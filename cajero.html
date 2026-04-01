@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cajero</title>
+    <link rel="stylesheet" href="css/cajero.css">
+</head>
+<body>
+    <h1 class="cajero">Cajero Automático</h1>
+    <div class="parent">
+        <div class="div1"> 
+            
+        <label for="Nombre">Nombre Completo </label>
+        <input type="text" name="Nombre" id="Nombre" placeholder="Nombre" required>
+
+        <label for="Cuenta">Numero de cuenta bancaria</label>
+        <input type="text" name="Cuenta" id="Cuenta" placeholder="Nro. de cuenta bancaria" required>
+
+        <label for="Retiro">Monto a retirar</label>
+        <input type="number" name="Retiro" id="Retiro" placeholder="Monto a retirar" required>
+        
+        <button onclick="retirar()">Retirar</button>
+    </div>
+    <div class="div2"> 
+        <label for="Deposito">Monto a depositar</label>
+        <input type="number" name="Deposito" id="Deposito" placeholder="Monto a depositar" required>
+        
+        <button  class="Deposito" onclick="depositar()">Depositar</button>
+    </div>
+    <div class="div3"> 
+        <h3>Saldo Disponible:
+            <span id="visor">1000</span><br>
+            <button class="ocultar" onclick="ocultar()">Ocultar Saldo</button>
+            <hr>
+        </h3>
+        
+    </div>
+    <div class="div4"> 
+        <h3>Historial de Trassacciones <hr></h3> 
+        <ul id="historial"></ul>
+    </div>
+    <div class="div5"> </div>
+    </div>
+    <script src="js/script.js"></script>
+</div>
+</body>
+</html>
